@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "otis-tells": {
+      "type": "http",
+      "url": "https://otistells.com/mcp"
+    }
+  }
+}
