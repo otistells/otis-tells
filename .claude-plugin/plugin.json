@@ -1,0 +1,28 @@
+{
+  "name": "otis-tells",
+  "displayName": "Otis Tells",
+  "version": "1.0.0",
+  "description": "Writes eerie \"In this town\" stories and builds them into blocky 3D videos on your own computer, with Blender. For people with an Otis Tells account, which comes with Story Town Kit.",
+  "author": {
+    "name": "Otis Tells",
+    "email": "hello@otistells.com",
+    "url": "https://otistells.com"
+  },
+  "homepage": "https://otistells.com",
+  "supportUrl": "https://otistells.com/story-helper",
+  "privacyPolicyUrl": "https://otistells.com/privacy",
+  "termsOfServiceUrl": "https://otistells.com/terms",
+  "license": "MIT",
+  "keywords": [
+    "story",
+    "script",
+    "short video",
+    "reels",
+    "3d animation",
+    "blender",
+    "in this town",
+    "storytelling",
+    "plot twist"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
