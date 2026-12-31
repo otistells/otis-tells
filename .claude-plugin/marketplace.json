@@ -1,6 +1,6 @@
 {
   "name": "otistells",
-  "description": "Story and video tools from Otis Tells.",
+  "description": "Story tools from Otis Tells.",
   "owner": {
     "name": "Otis Tells",
     "email": "hello@otistells.com"
@@ -9,7 +9,7 @@
     {
       "name": "otis-tells",
       "source": "./",
-      "description": "Writes eerie \"In this town\" stories and builds them into blocky 3D videos on your own computer, with Blender. For people with an Otis Tells account, which comes with Story Town Kit."
+      "description": "Writes short, eerie \"In this town\" stories for vertical videos and checks them for plot holes and timing. For people with an Otis Tells account, which comes with Story Town Kit."
     }
   ]
 }

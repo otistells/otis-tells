@@ -1,8 +1,8 @@
 {
   "name": "otis-tells",
   "displayName": "Otis Tells",
-  "version": "1.0.0",
-  "description": "Writes eerie \"In this town\" stories and builds them into blocky 3D videos on your own computer, with Blender. For people with an Otis Tells account, which comes with Story Town Kit.",
+  "version": "1.0.1",
+  "description": "Writes short, eerie \"In this town\" stories for vertical videos and checks them for plot holes and timing. For people with an Otis Tells account, which comes with Story Town Kit.",
   "author": {
     "name": "Otis Tells",
     "email": "hello@otistells.com",
@@ -18,8 +18,8 @@
     "script",
     "short video",
     "reels",
-    "3d animation",
-    "blender",
+    "shot list",
+    "video script",
     "in this town",
     "storytelling",
     "plot twist"
