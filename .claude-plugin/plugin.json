@@ -1,7 +1,7 @@
 {
   "name": "otis-tells",
   "displayName": "Otis Tells",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Writes short, eerie \"In this town\" stories for vertical videos and checks them for plot holes and timing. For people with an Otis Tells account, which comes with Story Town Kit.",
   "author": {
     "name": "Otis Tells",
